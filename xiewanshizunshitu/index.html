@@ -1,0 +1,984 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亵玩师尊_师尊题材仙侠原创_师尊角色同人故事</title>
+<meta name="description" content="亵玩师尊专题站，汇聚师尊题材仙侠原创连载、师尊与弟子人物谱、世界观解析与读者共创投稿，呈现完整的师徒修行故事世界。">
+<meta name="keywords" content="亵玩师尊,师尊题材仙侠,师尊角色同人,师徒修仙故事,仙侠原创小说">
+<meta name="author" content="亵玩师尊内容站">
+<meta name="theme-color" content="#2c3a6b">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="亵玩师尊_师尊题材仙侠原创_师尊角色同人故事">
+<meta property="og:description" content="师尊题材仙侠原创连载与人物世界观专题，包含连载阅读、人物谱、设定解析与读者共创入口。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "亵玩师尊",
+  "url": "https://example.com/",
+  "description": "师尊题材仙侠原创故事专题站，提供连载阅读、人物谱、世界观解析与共创投稿。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "亵玩师尊",
+  "url": "https://example.com/",
+  "description": "专注师尊题材仙侠原创内容的中文故事站",
+  "sameAs": ["https://example.com/"]
+}
+</script>
+<style>
+:root{
+  --ink:#1b1f33;
+  --ink-soft:#3a4060;
+  --muted:#5c6383;
+  --primary:#2c3a6b;
+  --primary-2:#3f5bb0;
+  --accent:#c0623a;
+  --accent-soft:#f3dccf;
+  --bg:#f4f6fb;
+  --surface:#ffffff;
+  --line:#dde3f0;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,38,80,.10);
+  --shadow-sm:0 4px 14px rgba(28,38,80,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .35vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,1.2rem + 3.2vw,3rem);letter-spacing:.02em}
+h2{font-size:clamp(1.4rem,1rem + 1.8vw,2.1rem)}
+h3{font-size:clamp(1.05rem,.9rem + .6vw,1.3rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.7em 1.2em;border-radius:0 0 10px 0;z-index:200}
+.skip:focus{left:0}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,246,251,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--primary);letter-spacing:.06em}
+.logo-mark{
+  width:2.1rem;height:2.1rem;flex:none;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--primary-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:var(--shadow-sm);
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;gap:.15rem;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .85rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:600;transition:.25s ease;
+}
+nav.main a:hover{background:#e6ebfa;color:var(--primary);text-decoration:none}
+nav.main a:focus-visible{outline:3px solid var(--primary-2);outline-offset:2px}
+nav.main a.active{background:var(--primary);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .7rem;cursor:pointer;color:var(--primary);font-size:1rem;font-weight:700;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--primary-2);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#f6f8ff;
+  background:
+    radial-gradient(900px 420px at 82% 12%,rgba(192,98,58,.36),transparent 60%),
+    radial-gradient(760px 460px at 12% 88%,rgba(63,91,176,.48),transparent 62%),
+    linear-gradient(150deg,#1b2140 0%,#29365f 48%,#3a4a80 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;opacity:.18;pointer-events:none;
+  background-image:radial-gradient(circle at 1px 1px,#fff 1px,transparent 0);
+  background-size:34px 34px;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;gap:2.2rem;
+  grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  padding:clamp(2.4rem,5vw,4.6rem) 0 clamp(2.6rem,5vw,4.4rem);
+  align-items:center;
+}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:#ffd9a8}
+.hero .lead{font-size:clamp(1rem,.95rem + .35vw,1.16rem);color:#d9e1f7;max-width:46ch}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.85rem;font-weight:700;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.35rem .85rem;border-radius:999px;margin-bottom:1.1rem;letter-spacing:.04em;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.75rem 1.5rem;font-weight:700;font-size:.98rem;cursor:pointer;border:0;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;font-family:inherit;
+}
+.btn:focus-visible{outline:3px solid #ffd9a8;outline-offset:3px}
+.btn-primary{background:linear-gradient(135deg,#e08355,#c0623a);color:#fff;box-shadow:0 10px 24px rgba(192,98,58,.34)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.26);
+  border-radius:22px;padding:1.3rem;backdrop-filter:blur(8px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;margin-bottom:1rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.35rem;color:#ffd9a8}
+.hero-stats span{font-size:.8rem;color:#cfd8f2}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:56rem;margin-bottom:2rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.16em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.6rem;
+}
+.sec-head p{color:var(--muted);margin-bottom:0}
+.alt{background:linear-gradient(180deg,#eef2fa,#f7f9fd)}
+
+/* feature list */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow-sm);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c4cdf0}
+.card h3{color:var(--primary);margin-bottom:.4em}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0}
+.card .tag{
+  align-self:flex-start;font-size:.75rem;font-weight:700;letter-spacing:.06em;
+  background:var(--accent-soft);color:#8f3f1e;padding:.2rem .65rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+/* works filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.5rem}
+.search-wrap{position:relative;flex:1 1 260px;max-width:420px}
+.search-wrap input{
+  width:100%;padding:.7rem 2.6rem .7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--surface);font-size:.95rem;color:var(--ink);font-family:inherit;
+}
+.search-wrap input:focus{outline:3px solid #b9c6ef;outline-offset:1px;border-color:var(--primary-2)}
+.search-wrap::after{content:"🔍";position:absolute;right:1rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.6}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  font-family:inherit;transition:.2s ease;
+}
+.chip:hover{border-color:var(--primary-2);color:var(--primary)}
+.chip:focus-visible{outline:3px solid var(--primary-2);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--primary);color:#fff;border-color:var(--primary)}
+.result-note{font-size:.88rem;color:var(--muted);margin-bottom:1rem}
+.work-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.work-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.work-card figure{margin:0;overflow:hidden;aspect-ratio:16/10;background:#dde5f6}
+.work-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.work-card:hover img{transform:scale(1.06)}
+.work-body{padding:1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-body h3{margin:0;color:var(--primary);font-size:1.08rem}
+.work-meta{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+.work-body p{font-size:.92rem;color:var(--ink-soft);margin:0}
+.work-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.7rem;flex-wrap:wrap}
+.small-btn{
+  border:1px solid var(--line);background:#f7f9fe;color:var(--ink-soft);
+  border-radius:999px;padding:.36rem .8rem;font-size:.82rem;font-weight:700;cursor:pointer;
+  font-family:inherit;transition:.2s ease;display:inline-flex;align-items:center;gap:.3rem;
+}
+.small-btn:hover{border-color:var(--primary-2);color:var(--primary)}
+.small-btn:focus-visible{outline:3px solid var(--primary-2);outline-offset:2px}
+.small-btn.liked{background:#fdece5;border-color:#e8a583;color:#b04d20}
+.small-btn.saved{background:#e8eefc;border-color:#9fb2e6;color:var(--primary)}
+.empty-note{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--muted);
+  background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* characters */
+.char-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(4,minmax(0,1fr))}
+.char-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .25s ease,box-shadow .25s ease;
+  cursor:pointer;
+}
+.char-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.char-card:focus-visible{outline:3px solid var(--primary-2);outline-offset:3px}
+.char-card img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.char-card .c-body{padding:.9rem 1rem 1.1rem}
+.char-card h3{margin:0 0 .25em;font-size:1rem;color:var(--primary)}
+.char-card .role{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.05em}
+.char-card p{font-size:.85rem;color:var(--muted);margin:.4em 0 0}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(180deg,var(--primary-2),var(--accent-soft));
+}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:.16rem;top:.55rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:var(--surface);border:3px solid var(--primary-2);
+}
+.timeline .when{font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.05em;display:block}
+.timeline h3{margin:.25em 0;font-size:1.02rem;color:var(--primary)}
+.timeline p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+/* faq */
+details.faq{
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1.1rem;margin-bottom:.75rem;transition:border-color .2s ease,box-shadow .2s ease;
+}
+details.faq[open]{border-color:#b9c6ef;box-shadow:var(--shadow-sm)}
+details.faq summary{
+  cursor:pointer;font-weight:700;color:var(--primary);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--accent);font-weight:800;font-size:1.05rem}
+details.faq[open] summary::after{content:"－"}
+details.faq summary:focus-visible{outline:3px solid var(--primary-2);outline-offset:4px;border-radius:6px}
+details.faq p{margin:.8rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+/* community / join */
+.join-panel{
+  background:linear-gradient(150deg,#243056,#33467c);color:#eef2ff;border-radius:24px;
+  padding:clamp(1.6rem,4vw,3rem);display:grid;gap:1.8rem;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);
+  box-shadow:var(--shadow);
+}
+.join-panel h2{color:#fff}
+.join-panel p{color:#cdd7f4}
+.join-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem}
+.join-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.94rem;color:#dbe3f9}
+.join-list li::before{content:"◆";color:#ffc79a;font-size:.75rem;line-height:1.9}
+.join-form{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);border-radius:18px;padding:1.3rem}
+.join-form label{display:block;font-size:.85rem;font-weight:700;margin-bottom:.35rem;color:#dbe3f9}
+.join-form input,.join-form select{
+  width:100%;padding:.65rem .9rem;border-radius:12px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.92);color:var(--ink);font-family:inherit;font-size:.94rem;
+}
+.join-form input:focus,.join-form select:focus{outline:3px solid #ffd9a8;outline-offset:2px}
+.join-form .field{margin-bottom:.9rem}
+.form-msg{font-size:.86rem;margin-top:.6rem;color:#ffd9a8;min-height:1.2em}
+
+/* footer */
+footer.site{background:#1a2140;color:#c3cdea;padding:3rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,.8fr))}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer.site a{color:#c3cdea}
+footer.site a:hover{color:#ffd9a8}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.footer-brand p{font-size:.9rem;max-width:38ch;color:#aab6da}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.83rem;color:#8f9cc4;
+}
+
+/* mobile drawer */
+@media (max-width:900px){
+  .nav-toggle{display:inline-block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--surface);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.6rem 5vw 1rem;
+    display:none;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.7rem .9rem;border-radius:12px}
+  .hero-inner{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .char-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .join-panel{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.3rem}
+  .hero-stats strong{font-size:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+
+/* utility */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#1b2140;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s ease;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,26,50,.6);display:none;place-items:center;z-index:400;padding:1rem;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:var(--surface);border-radius:20px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:var(--shadow);position:relative;max-height:86vh;overflow:auto;
+}
+.modal-box h3{color:var(--primary);margin-top:0}
+.modal-close{
+  position:absolute;top:.7rem;right:.9rem;background:none;border:0;font-size:1.4rem;
+  cursor:pointer;color:var(--muted);line-height:1;padding:.3rem;
+}
+.modal-close:focus-visible{outline:3px solid var(--primary-2);outline-offset:2px;border-radius:8px}
+.modal-box img{width:100%;border-radius:14px;margin-bottom:1rem;aspect-ratio:16/10;object-fit:cover}
+.modal-box p{font-size:.94rem;color:var(--ink-soft)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s ease;z-index:250;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--primary-2)}
+#toTop:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-bar">
+    <div class="logo"><span class="logo-mark" aria-hidden="true">亵</span>亵玩师尊</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">专题首页</a></li>
+        <li><a href="#works">连载书单</a></li>
+        <li><a href="#chars">人物谱</a></li>
+        <li><a href="#world">世界观</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">共创投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="intro" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge">师尊题材仙侠原创 · 持续连载中</span>
+        <h1 id="heroTitle">亵玩师尊：师徒之间，<em>一场修行与心性的长考</em></h1>
+        <p class="lead">「亵玩师尊」不是一句轻慢的玩笑，而是本站自成立以来坚持的创作主题：以师尊与弟子的微妙关系为轴心，写师徒同修、心魔试炼、礼法冲突与自我觉醒。我们聚合长篇连载、人物志、设定考据与读者共创，让每一段师徒关系都落到具体的人、事与选择上。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览连载书单</a>
+          <a class="btn btn-ghost" href="#world">查看世界观设定</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="站点数据概览">
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=70" alt="云海之上的仙山石阶，象征师尊题材故事中的修行长路" loading="lazy">
+        <div class="hero-stats">
+          <div><strong>36</strong><span>连载篇章</span></div>
+          <div><strong>12</strong><span>核心人物</span></div>
+          <div><strong>5</strong><span>设定卷宗</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Why Here</span>
+        <h2 id="featTitle">为什么我们专注「亵玩师尊」这一主题</h2>
+        <p>师尊题材的魅力，在于它天然带着权力、礼法与情感的三重张力。我们不做浮皮潦草的刺激描写，而是把师徒关系放回具体处境里，看角色如何面对尊卑、道义与自我。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">关系即叙事</span>
+          <h3>师徒关系是故事骨架</h3>
+          <p>每一次授业、每一场试炼、每一回礼法碰撞，都会推动人物关系发生变化。我们让「师尊」先成为一个可信的人，再谈情节走向。</p>
+        </article>
+        <article class="card">
+          <span class="tag">设定即考据</span>
+          <h3>世界观有据可依</h3>
+          <p>从师门戒律、道统传承到境界划分，本站用卷宗式的设定文档统一口径，避免同一处境在不同篇章里互相打架。</p>
+        </article>
+        <article class="card">
+          <span class="tag">共创即延续</span>
+          <h3>读者参与故事生长</h3>
+          <p>人物志、支线、番外都开放建议入口。你提出的弟子性格或师门轶事，可能成为下一篇连载的起点。</p>
+        </article>
+        <article class="card">
+          <span class="tag">生活化的仙侠</span>
+          <h3>修行之外的烟火气</h3>
+          <p>药庐煎药、山门挑水、冬夜烤栗子、抄写典籍——这些日常细节让师徒相处更有分量，也让读者更容易代入。</p>
+        </article>
+        <article class="card">
+          <span class="tag">节奏可控</span>
+          <h3>长篇连载与短篇番外并行</h3>
+          <p>主线按卷推进，番外按人物补完。读者既可追长线，也能随时读一篇独立故事了解某个师尊的来路。</p>
+        </article>
+        <article class="card">
+          <span class="tag">阅读友好</span>
+          <h3>适配各种屏幕</h3>
+          <p>纯文字为主、图片为辅的排版，配合响应式布局，手机通勤或夜间阅读都不必反复缩放。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="alt" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Library</span>
+        <h2 id="worksTitle">师尊题材连载书单</h2>
+        <p>按题材与叙事重心分类。可以输入关键词筛选，也可以点击标签切换。点击「收藏」保存你关注的作品，点击心形为作品点赞。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <label class="skip" for="workSearch">搜索作品</label>
+          <input id="workSearch" type="search" placeholder="搜索书名、人物或关键词…" autocomplete="off">
+        </div>
+        <div class="chips" id="workChips" role="group" aria-label="作品标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="山门日常" aria-pressed="false">山门日常</button>
+          <button class="chip" data-tag="心魔试炼" aria-pressed="false">心魔试炼</button>
+          <button class="chip" data-tag="礼法冲突" aria-pressed="false">礼法冲突</button>
+          <button class="chip" data-tag="旧案重提" aria-pressed="false">旧案重提</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="work-card" data-tags="山门日常,礼法冲突" data-text="煎药录 云栖山 师尊 弟子 药庐 戒律">
+          <figure><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="雪后山门石阶与松枝，对应《煎药录》的山门日常场景" loading="lazy"></figure>
+          <div class="work-body">
+            <span class="work-meta">连载中 · 第一卷 药香</span>
+            <h3>煎药录</h3>
+            <p>云栖山药庐弟子每日煎药，师尊却总在深夜独自守着炉火。一纸旧方牵出师门戒律，也牵出师徒两人都不敢明说的心事。</p>
+            <div class="work-actions">
+              <button class="small-btn like-btn" data-base="128">♡ <span>128</span></button>
+              <button class="small-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="心魔试炼" data-text="问心台 心魔 试炼 师尊 弟子 境界 闭关">
+          <figure><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="雾气笼罩的山谷，对应《问心台》中弟子独自登台的试炼场景" loading="lazy"></figure>
+          <div class="work-body">
+            <span class="work-meta">连载中 · 第二卷 登台</span>
+            <h3>问心台</h3>
+            <p>逢境界关隘，弟子须独自登台过心魔。师尊只能留在台下，连一句提醒都不能给。这一卷写的是放手，也是看见。</p>
+            <div class="work-actions">
+              <button class="small-btn like-btn" data-base="205">♡ <span>205</span></button>
+              <button class="small-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="礼法冲突,旧案重提" data-text="戒律册 门规 礼法 旧案 师尊 弟子 长老">
+          <figure><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=70" alt="夜色中的山间灯火，对应《戒律册》里门规与旧案的章节氛围" loading="lazy"></figure>
+          <div class="work-body">
+            <span class="work-meta">连载中 · 第三卷 旧砚</span>
+            <h3>戒律册</h3>
+            <p>师门抄录戒律的旧册被人翻出，页边批注出自一位早已离山的师尊。弟子发现，自己尊敬的师父当年也曾在规矩边缘走过。</p>
+            <div class="work-actions">
+              <button class="small-btn like-btn" data-base="171">♡ <span>171</span></button>
+              <button class="small-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="山门日常" data-text="长明灯 守夜 山门 师尊 弟子 冬至 灯油">
+          <figure><img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=700&q=70" alt="城市与山影之间的长明灯火，对应《长明灯》的冬至守夜故事" loading="lazy"></figure>
+          <div class="work-body">
+            <span class="work-meta">番外 · 短篇集</span>
+            <h3>长明灯</h3>
+            <p>冬至夜，师徒轮流守灯添油。话不多，却把多年相处说尽了。这一篇是全书最安静、也最被读者反复提起的番外。</p>
+            <div class="work-actions">
+              <button class="small-btn like-btn" data-base="264">♡ <span>264</span></button>
+              <button class="small-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="心魔试炼,礼法冲突" data-text="剑穗 剑 试炼 师尊 弟子 断舍 抉择">
+          <figure><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=700&q=70" alt="云层之上的山巅，对应《剑穗》里弟子弃剑与师尊抉择的高潮段落" loading="lazy"></figure>
+          <div class="work-body">
+            <span class="work-meta">连载中 · 第四卷 断舍</span>
+            <h3>剑穗</h3>
+            <p>一根旧剑穗，系着弟子入门时的第一课，也系着师尊未说出口的期许。当试炼要求二选一，师徒各自都要做出回答。</p>
+            <div class="work-actions">
+              <button class="small-btn like-btn" data-base="143">♡ <span>143</span></button>
+              <button class="small-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="旧案重提,山门日常" data-text="药庐冬话 药庐 旧事 师尊 弟子 冬夜 炉火">
+          <figure><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="林间晨雾与药草坡地，对应《药庐冬话》的集体叙事场景" loading="lazy"></figure>
+          <div class="work-body">
+            <span class="work-meta">番外 · 多人叙事</span>
+            <h3>药庐冬话</h3>
+            <p>腊月里药庐围炉，几个师兄弟凑在一起讲各自师尊的旧事，讲着讲着，就把很多年前的一桩悬案讲明白了。</p>
+            <div class="work-actions">
+              <button class="small-btn like-btn" data-base="97">♡ <span>97</span></button>
+              <button class="small-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="chars" aria-labelledby="charsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Cast</span>
+        <h2 id="charsTitle">师尊与弟子人物谱</h2>
+        <p>每个角色都有明确的位置与困境。点击任意人物卡片，可展开查看其人物小传与主要关系脉络。</p>
+      </div>
+      <div class="char-grid" id="charGrid">
+        <article class="char-card" tabindex="0" role="button" data-name="沈砚秋"
+          data-img="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=70"
+          data-desc="云栖山药师一脉的师尊，性情沉静，惯以配药喻人。早年因一桩旧方被门规问责，此后对弟子格外严苛，却也格外护短。他在本专题多条故事线中反复出现。">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=70" alt="沈砚秋人物形象，云栖山药师一脉的师尊" loading="lazy">
+          <div class="c-body">
+            <span class="role">师尊 · 药师</span>
+            <h3>沈砚秋</h3>
+            <p>以药喻人，外冷内热。</p>
+          </div>
+        </article>
+
+        <article class="char-card" tabindex="0" role="button" data-name="陆知遥"
+          data-img="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=70"
+          data-desc="沈砚秋关门弟子，记性好、性子倔。煎药时常偷偷记下师父的每一个叮嘱，也在一次次试炼中学会理解师尊的沉默。她的成长线是《煎药录》的主干。">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=70" alt="陆知遥人物形象，沈砚秋的关门弟子" loading="lazy">
+          <div class="c-body">
+            <span class="role">弟子 · 药庐</span>
+            <h3>陆知遥</h3>
+            <p>倔强记好，凡事亲记。</p>
+          </div>
+        </article>
+
+        <article class="char-card" tabindex="0" role="button" data-name="谢无咎"
+          data-img="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=70"
+          data-desc="问心台一脉的守台师尊，为人寡言。他负责记录每一位弟子登台结果，却极少介入其中。在《问心台》第二卷里，他第一次为弟子的选择破例开口。">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=70" alt="谢无咎人物形象，问心台守台师尊" loading="lazy">
+          <div class="c-body">
+            <span class="role">师尊 · 守台</span>
+            <h3>谢无咎</h3>
+            <p>寡言守台，记录者。</p>
+          </div>
+        </article>
+
+        <article class="char-card" tabindex="0" role="button" data-name="白桐"
+          data-img="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=600&q=70"
+          data-desc="山门戒律堂执事，心细如发。她翻出旧砚批注，推动《戒律册》整条悬案线。她既是规矩的维护者，也是最早怀疑规矩并不总是公正的人。">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=600&q=70" alt="白桐人物形象，山门戒律堂执事" loading="lazy">
+          <div class="c-body">
+            <span class="role">执事 · 戒律堂</span>
+            <h3>白桐</h3>
+            <p>守规矩，也质疑规矩。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="world" class="alt" aria-labelledby="worldTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Worldview</span>
+        <h2 id="worldTitle">「亵玩师尊」的世界观与设定卷宗</h2>
+        <p>设定是故事的地基。以下为本站统一使用的几组核心设定，连载与番外均以此为据，读者也可据此判断情节是否自洽。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">道统</span>
+          <h3>师门结构与传承</h3>
+          <p>修行门派以师门为最小单位，师尊掌授业、立规矩、定去留，弟子则需完成授业、试炼与出师三个阶段。同一师门内部，弟子之间以入门先后论长幼，但不以资质论高下。师门之间设有联修与互访制度，这也让不同师尊之间的旧交与旧怨有了自然的发生场景。本站所有故事都建立在这套结构之上，因此人物的每一句抱怨、每一次越界，都能在师门秩序中找到对应位置。</p>
+        </article>
+        <article class="card">
+          <span class="tag">核心场景</span>
+          <h3>问心台与境界关隘</h3>
+          <p>弟子逢境界关隘须独登问心台，台上所见皆为心魔所化，形貌取自本人最不愿面对的记忆。守台师尊只负责记录结果，不得干预。这个设定把「师尊」放到了最尴尬的位置：他能教，却不能替；他能忧，却不能言。围绕问心台，本站写了大量师徒彼此错身而过的细节，也是「亵玩师尊」主题里最具张力的一环。</p>
+        </article>
+        <article class="card">
+          <span class="tag">空间</span>
+          <h3>云栖山与药庐</h3>
+          <p>云栖山是故事的主舞台，山势平缓，常年多雾，适合种植各类药草。药庐位于半山腰，是弟子们日常停留最久的地方。药庐既是授业场所，也是情绪缓冲地带——许多说不出口的话，都在配药、煎药、添水这些重复动作里完成传递。写山门日常的篇章，几乎都以药庐为核心场景。</p>
+        </article>
+        <article class="card">
+          <span class="tag">时间</span>
+          <h3>冬至守灯与长夜</h3>
+          <p>每年冬至夜，弟子需轮值守灯添油至天明。这一夜不设功课、不拘礼数，师徒可以围坐闲谈。本站把冬至夜定为全书的「坦白夜」，大量人物关系的转折都发生在这几个安静的长夜里。守灯既是仪式，也是叙事工具，读者常把它视作解释人物动机的关键线索。</p>
+        </article>
+      </div>
+
+      <div style="margin-top:2.2rem">
+        <h3 style="color:var(--primary)">故事时间线摘录</h3>
+        <ol class="timeline">
+          <li>
+            <span class="when">初年 · 春</span>
+            <h3>陆知遥入门</h3>
+            <p>沈砚秋收下关门弟子，第一课不是识药，而是抄一整天门规。弟子不服，师尊没有解释，只让她抄完再说。</p>
+          </li>
+          <li>
+            <span class="when">第三年 · 秋</span>
+            <h3>首次登问心台</h3>
+            <p>陆知遥在台上见到自己入门时的样子，惊愕之下失了先手。谢无咎在册上只写了三个字：可再试。</p>
+          </li>
+          <li>
+            <span class="when">第五年 · 冬</span>
+            <h3>旧砚批注被发现</h3>
+            <p>白桐整理戒律堂旧册，翻出被夹在其中的批注本。一条关于旧方的质疑，指向沈砚秋当年的那次问责。</p>
+          </li>
+          <li>
+            <span class="when">第六年 · 冬</span>
+            <h3>冬至夜的追问</h3>
+            <p>守灯之夜，陆知遥终于把那句藏了五年的问题问出口。沈砚秋添了一勺灯油，回答得极短，却让整卷故事转向。</p>
+          </li>
+          <li>
+            <span class="when">第七年 · 春</span>
+            <h3>断舍之试</h3>
+            <p>《剑穗》卷高潮。试炼要求二选一，师徒二人各自作答，答案并不相同，却都没有错。</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于「亵玩师尊」主题的常见问题</h2>
+        <p>以下是新读者与投稿者问得最多的几类问题，点击标题可展开查看。</p>
+      </div>
+      <details class="faq" open>
+        <summary>「亵玩师尊」这个主题具体写什么？</summary>
+        <p>它关注的不是猎奇，而是师尊与弟子之间那种既亲密又受约束的关系。权力不对等、礼法压力、道义选择、彼此误解与和解，都是这一主题的书写范围。本站的故事以人物关系推动情节，日常细节与修行设定并重，读者不需要预先了解任何前置内容也能读懂。</p>
+      </details>
+      <details class="faq">
+        <summary>没有读过前面的篇章，可以直接看番外吗？</summary>
+        <p>可以。番外按人物或场景独立成篇，每篇开头都有简短的前情提要。如果你偏爱安静温热的叙事，建议从《长明灯》开始；如果你想了解主线节奏，可以从《煎药录》第一卷入手。</p>
+      </details>
+      <details class="faq">
+        <summary>设定卷宗里的规则会随连载改动吗？</summary>
+        <p>核心设定一经确立便不轻易更改，后续补充会以标注版本的方式追加，而不是推翻既有内容。若发现篇章之间存在口径不一致，欢迎通过投稿入口反馈，我们会在下一轮修订中统一。</p>
+      </details>
+      <details class="faq">
+        <summary>读者怎么参与到故事创作中？</summary>
+        <p>可以提交人物设想、支线片段、师门轶事或设定疑问。我们会择优采纳并署名，也会把有代表性的意见整理进设定卷宗。投稿内容无需长篇大论，一条具体的场景或一个可信的性格细节，往往比宏大的构想更有用。</p>
+      </details>
+      <details class="faq">
+        <summary>页面上的收藏和点赞有什么用？</summary>
+        <p>收藏与点赞仅保存在你当前使用的浏览器中，不需要注册登录。收藏可帮助你下次快速找到关注的作品，点赞数据则会成为我们安排后续连载优先级的参考之一。</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="join" class="alt" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="join-panel">
+        <div>
+          <span class="kicker" style="color:#ffd9a8">Co-create</span>
+          <h2 id="joinTitle">加入「亵玩师尊」共创计划</h2>
+          <p>无论你是长期追读的老读者，还是第一次接触师尊题材的新朋友，都欢迎把自己看到的人物、场景与疑问交给我们。我们相信，一个好故事往往从一个具体的细节开始。</p>
+          <ul class="join-list">
+            <li>提交人物设想或师门轶事，择优采纳并署名</li>
+            <li>参与设定卷宗的版本校对，帮助统一口径</li>
+            <li>加入读者讨论，为连载分支提供参考方向</li>
+            <li>参与长夜共读活动，分享自己的师尊题材阅读笔记</li>
+          </ul>
+        </div>
+        <form class="join-form" id="joinForm" novalidate>
+          <div class="field">
+            <label for="joinName">你的名字或笔名</label>
+            <input id="joinName" name="name" type="text" placeholder="例如：山间添灯人" required>
+          </div>
+          <div class="field">
+            <label for="joinType">投稿类型</label>
+            <select id="joinType" name="type">
+              <option>人物设想</option>
+              <option>支线片段</option>
+              <option>师门轶事</option>
+              <option>设定疑问与校对</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="joinMail">联系邮箱</label>
+            <input id="joinMail" name="mail" type="email" placeholder="用于回复投稿进展" required>
+          </div>
+          <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center">提交投稿意向</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo" style="color:#fff"><span class="logo-mark" aria-hidden="true">亵</span>亵玩师尊</div>
+        <p style="margin-top:.9rem">专注师尊题材仙侠原创的中文故事站。以师徒关系为轴心，写修行、写日常、写选择，也写那些说不出口的话。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">专题首页</a></li>
+          <li><a href="#works">连载书单</a></li>
+          <li><a href="#chars">人物谱</a></li>
+          <li><a href="#world">世界观设定</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">共创投稿</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#works">读者推荐</a></li>
+          <li><a href="#world">设定校对</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 亵玩师尊 · 师尊题材仙侠原创内容专题</span>
+      <span>本站故事均为原创虚构，人物与门派对应当代阅读语境</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="charModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭人物小传">×</button>
+    <img id="modalImg" src="" alt="">
+    <h3 id="modalTitle"></h3>
+    <p id="modalDesc"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* ---------- nav active state on scroll ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- works filter ---------- */
+  var grid = document.getElementById('workGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.work-card'));
+  var searchInput = document.getElementById('workSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#workChips .chip'));
+  var resultNote = document.getElementById('resultNote');
+  var activeTag = '全部';
+
+  var emptyNote = document.createElement('div');
+  emptyNote.className = 'empty-note';
+  emptyNote.textContent = '没有找到匹配的作品。试试更短的关键词，或切换到「全部」标签。';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(',');
+      var text = ((card.getAttribute('data-text') || '') + ' ' + card.textContent).toLowerCase();
+      var tagOk = activeTag === '全部' || tags.indexOf(activeTag) !== -1;
+      var qOk = !q || text.indexOf(q) !== -1;
+      var visible = tagOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultNote.textContent = '当前显示 ' + shown + ' 部作品' + (activeTag === '全部' ? '' : '（标签：' + activeTag + '）') +
+      (q ? '，搜索词：「' + searchInput.value.trim() + '」' : '');
+    if(shown === 0){
+      if(!grid.contains(emptyNote)) grid.appendChild(emptyNote);
+    } else if(grid.contains(emptyNote)){
+      grid.removeChild(emptyNote);
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* ---------- like / save ---------- */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-base'), 10) || 0;
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        likeBtn.firstChild.nodeValue = '♡ ';
+        countEl.textContent = base;
+        showToast('已取消点赞');
+      } else {
+        likeBtn.classList.add('liked');
+        likeBtn.firstChild.nodeValue = '♥ ';
+        countEl.textContent = base + 1;
+        showToast('感谢点赞，已记录你的偏好');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，下次可快速找到' : '已取消收藏');
+    }
+  });
+
+  /* ---------- character modal ---------- */
+  var modal = document.getElementById('charModal');
+  var modalClose = document.getElementById('modalClose');
+  var modalImg = document.getElementById('modalImg');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var lastFocus = null;
+
+  function openChar(card){
+    lastFocus = card;
+    modalTitle.textContent = card.getAttribute('data-name');
+    modalDesc.textContent = card.getAttribute('data-desc');
+    modalImg.src = card.getAttribute('data-img');
+    modalImg.alt = card.getAttribute('data-name') + '的人物小传配图';
+    modal.classList.add('open');
+    modalClose.focus();
+  }
+  function closeChar(){
+    modal.classList.remove('open');
+    if(lastFocus) lastFocus.focus();
+  }
+
+  var charCards = Array.prototype.slice.call(document.querySelectorAll('.char-card'));
+  charCards.forEach(function(card){
+    card.addEventListener('click', function(){ openChar(card); });
+    card.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){
+        e.preventDefault();
+        openChar(card);
+      }
+    });
+  });
+  modalClose.addEventListener('click', closeChar);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeChar();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeChar();
+  });
+
+  /* ---------- join form ---------- */
+  var form = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('joinName').value.trim();
+    var mail = document.getElementById('joinMail').value.trim();
+    var type = document.getElementById('joinType').value;
+    if(!name){ formMsg.textContent = '请先填写你的名字或笔名。'; return; }
+    if(!mail || mail.indexOf('@') === -1){ formMsg.textContent = '请填写有效的联系邮箱。'; return; }
+    formMsg.textContent = '已收到「' + type + '」投稿意向（' + name + '），我们会在三个工作日内通过邮箱回复。';
+    showToast('投稿意向已提交');
+    form.reset();
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
